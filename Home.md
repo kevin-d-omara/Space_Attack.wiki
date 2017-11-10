@@ -1,0 +1,1 @@
+*Hey ... gunner ... I figured out how to hack into the armory and requisition extra supplies! When you've logged in, but before mission debriefing, try to access menu item "7". Looks like the technicians put that in there for testing, but forgot to take it out!!*
